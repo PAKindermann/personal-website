@@ -8,7 +8,7 @@ about:
   links:
     - text: Email
       icon: envelope-fill
-      href: mailto:paul.kindermann@soton.ac.uk
+      href: mailto:p.a.kindermann@soton.ac.uk
     - text: Bluesky
       icon: bluesky
       href: https://bsky.app/profile/paul-kindermann.net
