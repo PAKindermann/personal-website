@@ -1,41 +1,31 @@
 project:
-  type: website
+  type: default
   output-dir: docs
   render:
-  - index.qmd
-  - research.qmd
-  - impressum.qmd
-  - teaching.qmd
-  - CV.qmd
-  - contact.qmd
+    - index.qmd
+    - impressum.qmd
   resources:
-  - CNAME
-  - .nojekyll
+    - CNAME
+    - .nojekyll
+    - favicon.ico
+    - assets/*
+    - fonts/*
+    - img/*
+    - files/*
+    # redirects from old pages
+    - research.html
+    - CV.html
+    - teaching.html
+    - contact.html
 
-website:
-  title: "Paul Kindermann"
-  navbar:
-    left:
-      - href: research.qmd
-        text: Research
-      - href: CV.qmd
-        text: CV
-      - href: teaching.qmd
-        text: Teaching
-      - href: contact.qmd
-        text: Contact
-    
-  page-footer:
-    left: "© 2024 Paul A Kindermann"
-    right: 
-      - text: "Imprint & disclaimer"
-        href: impressum.qmd
+filters:
+  - _filters/entries.lua
 
 format:
   html:
-    theme:
-    - litera
-    - custom.scss
+    theme: none
+    minimal: true
+    lang: en-GB
+    include-after-body: _includes/scripts.html
 
-editor: visual
-
+editor: source

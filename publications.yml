@@ -1,0 +1,60 @@
+# Lists: publications, work_in_progress, data
+# Fields: id, title, url, authors, venue, year, note, links, abstract, keywords
+# links: Markdown links, e.g. "[PDF](https://...) [Data](https://...) [Slides](files/....pdf)"
+# abstract: text block after "abstract: |"
+
+publications:
+
+  - id: simulating-reform
+    title: "Simulating democratic reform in the EU: Self-legitimation through participatory innovation"
+    url: "https://doi.org/10.1080/13501763.2025.2554911"
+    venue: "*Journal of European Public Policy* 33 (11): 3003–30"
+    year: 2025
+    note: "Covered in [FEPS Policy Studies](https://www.tasc.ie/assets/files/pdf/feps_policy_study_-_participatory_budgeting.pdf)"
+    links: "[PDF](https://www.tandfonline.com/doi/pdf/10.1080/13501763.2025.2554911) [Data](https://doi.org/10.17605/OSF.IO/JHCXT)"
+    abstract: |
+      The European Commission has increasingly invested in forms of direct citizen engagement, recently establishing European Citizens' Panels as part of its ‘new push for European Democracy’. While such processes have usually been explained as efforts at institutional legitimation, participatory innovations in the EU prove theoretically puzzling: Their strategic and functional value for the Commission remains elusive. This paper develops an alternative theoretical proposition: Rather than legitimating the Commission to an external audience, participatory innovation functions as a simulation of democratic reform that addresses a need for self-legitimation. The analysis demonstrates that participatory innovation can provide the means of self-legitimation precisely because it does not realise democratic participation but enacts a performance of democratic reform. This performance should be understood as a simulation of reform that is both produced by the Commission with a field of advocates, experts, and participation professionals, and designed primarily for this same field of actors. In this way, the instrumental value of participatory innovation lies in how it justifies the work and authority of the Commission to itself. The theoretical proposition is grounded in an empirical study that draws on document analysis of institutional discourse, data on affiliations between actors in the field, and elite interviews.
+    keywords: "legitimation; European Union; citizen engagement; democratic innovations; institutional reform; social theory"
+
+work_in_progress:
+
+  - id: innovating-democracy
+    title: "Innovating democracy for the worse? Participatory promises and institutional reform in Europe"
+    note: "Monograph in preparation; invited for presentation at the Mainz Centre for Empirical Democracy Research, spring 2027"
+
+  - id: politicising-democratic-innovations
+    title: "Politicising democratic innovations? Experimental and qualitative evidence on the legitimacy of minipublics"
+    authors: "With Rikki Dean and Elena Pro"
+    note: "Working paper, presented at EPSS and EPOP 2026"
+    links: "[Slides](files/slides-politicising-democratic-innovations.pdf)"
+
+  - id: public-resonance
+    title: "The Public Resonance of Inclusive Participatory Processes"
+    authors: "With Rikki Dean and Mollie Ruler"
+    note: "Working paper, presented at ECPR 2026"
+    links: "[Pre-registration](https://osf.io/ahcd4) [Data](https://doi.org/10.5281/zenodo.23595456) [Slides](files/slides-public-resonance.pdf)"
+
+  - id: what-do-europeans-want
+    title: "What do Europeans want from democratic governance?"
+    authors: "With Camille Bedock, Rikki Dean and Lilian Holsteins"
+    venue: "Introduction to special issue, *Journal of European Public Policy*"
+    note: "Special issue accepted for publication, expected late 2027"
+
+  - id: focus-groups
+    title: "Focus groups for experimental and survey design – taking mixed methods seriously"
+    authors: "With Rikki Dean"
+    note: "Working paper"
+
+  - id: democratic-innovations-solution
+    title: "What are democratic innovations a solution to? Participatory promises and political discontent in liberal democracies"
+    note: "Working paper"
+
+data:
+
+  - id: data-conjoint-germany-2026
+    title: "INSPIRE-PoPPiE Conjoint Survey on Inclusive Participatory Processes, Germany 2026"
+    authors: "With Rikki Dean and Mollie Ruler"
+    venue: "*Zenodo*"
+    year: 2026
+    note: "Online survey experiment of 3,000 adults in Germany on how inclusive participatory processes should be designed."
+    links: "[Data](https://doi.org/10.5281/zenodo.23595456)"

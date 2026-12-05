@@ -1,25 +1,149 @@
 ---
-title: "Paul A. Kindermann"
-about:
-  template: trestles
-  image: personalphoto.jpeg
-  image-shape: rectangle
-  image-width: 16rem
-  links:
-    - text: Email
-      icon: envelope-fill
-      href: mailto:p.a.kindermann@soton.ac.uk
-    - text: Bluesky
-      icon: bluesky
-      href: https://bsky.app/profile/paul-kindermann.net
+pagetitle: "Paul A. Kindermann"
+include-in-header:
+  - _includes/head.html
+  - _includes/head-index.html
 ---
 
-I am a postdoc at the [University of Southampton](https://www.southampton.ac.uk/people/66znvm/doctor-paul-kindermann), Department of Politics, and a visiting fellow at the LSE [European Institute](https://www.lse.ac.uk/european-institute/people/kindermann-paul), working at the intersection of political sociology and normative political theory. In my [research](research.qmd), I specialise in the comparative study of political participation and institutional design in Europe, and I have a strong interest in the European Union; my [first article](https://doi.org/10.1080/13501763.2025.2554911) on the role of democratic innovations in the EU has been published in the Journal of European Public Policy. See [my CV](CV.qmd) for further details on my background.
+<a class="skip-link" href="#main">Skip to content</a>
 
-During my graduate studies in Europe and the United States, I have taught seminars on these subjects at LSE, in Frankfurt, and Hamburg. Besides, I am a mentor at the Friedrich-Ebert-Foundation. Please [get in touch](contact.qmd) about collaborations, ideas, and questions!
+::::::: {.site}
 
-<!-- ## Research -->
+:::: {.sidebar role="complementary"}
 
-<!-- Simulating democratic reform in the EU: self-legitimation through participatory innovation, *Journal of European Public Policy*, 2025, DOI: [10.1080/13501763.2025.2554911](https://doi.org/10.1080/13501763.2025.2554911) -->
+::: {.portrait}
+<img src="img/portrait.jpg" alt="Portrait of Paul A. Kindermann" width="560" height="560">
+:::
 
-<!-- Politicising democratic innovations? Evidence on the divided public resonance of minipublics, Working paper, with [Elena Pro](https://elena-pr.github.io) -->
+<h1 class="name">Paul A. Kindermann</h1>
+
+::: {.positions}
+Postdoctoral Research Fellow\
+[University of Southampton](https://www.southampton.ac.uk/people/66znvm/doctor-paul-kindermann)
+
+Visiting Fellow\
+[LSE European Institute](https://www.lse.ac.uk/european-institute/people/kindermann-paul)
+:::
+
+::: {.profile-links}
+- [CV (PDF)](files/CV_Kindermann.pdf)
+- [Google Scholar](https://scholar.google.com/citations?user=UpFuWHMAAAAJ&hl=en)
+- [Bluesky](https://bsky.app/profile/paul-kindermann.net)
+- [GitHub](https://github.com/PAKindermann)
+- [Email](mailto:p.a.kindermann@soton.ac.uk)
+:::
+
+::::
+
+:::: {#main .content role="main"}
+
+I am a postdoctoral researcher in the Department of Politics and International Relations at the University of Southampton and a visiting fellow at the LSE European Institute. A political scientist and theorist by training, I work at the intersection of political sociology and democratic theory. My research asks how political participation and citizenship are changing in liberal democracies, and what this means for the feasibility and desirability of institutional reform. I also have a strong interest in how these questions bear on governance and democratic legitimacy beyond the nation state, especially in the European Union.
+
+My current work focuses on democratic innovations such as minipublics, which have become a prominent effort to rejuvenate the democratic process: Combining qualitative and experimental methods, I examine the promises of these institutional initiatives and reforms, scrutinising their often implicit empirical assumptions. My book project brings these strands together: Grounded in a set of original empirical studies of citizens and political elites in Europe, it asks whether democratic innovations may deepen rather than counter the polarisation and political alienation they are meant to address.
+
+```{=html}
+<nav class="tabs" aria-label="Sections">
+<a href="#research">Research</a>
+<a href="#teaching">Teaching</a>
+<a href="#projects">Projects</a>
+</nav>
+```
+
+::::: {#research .tab-panel}
+## Research {#research-heading}
+
+### Publications {#publications}
+
+::: {.entries source="publications"}
+:::
+
+### Work in progress {#work-in-progress}
+
+::: {.entries source="work_in_progress"}
+:::
+
+### Data {#data}
+
+::: {.entries source="data"}
+:::
+:::::
+
+::::: {#teaching .tab-panel}
+## Teaching {#teaching-heading}
+
+I have taught seminars in political science and political theory – connecting normative perspectives on democracy with empirical questions about how citizens and institutions actually behave. My teaching interests include: Comparative politics and political sociology, especially political participation and public opinion in Europe; governance beyond the nation-state, esp. politics and public policy of the European Union; democratic theory and the history of political thought, especially twentieth-century.
+
+### Teaching experience
+
+::: {.entry}
+::: {.entry-title}
+Government, Politics and Public Policy in the European Union
+:::
+::: {.entry-venue}
+London School of Economics and Political Science, 2022–2024
+:::
+::: {.entry-note}
+Graduate Teaching Assistant, undergraduate course (GV251). Nominated for the LSE SU Teaching Awards for ‘Excellent feedback and communication’ and ‘Outstanding teaching’.
+:::
+:::
+
+::: {.entry}
+::: {.entry-title}
+Associate Fellow of Advance HE (AFHEA)
+:::
+::: {.entry-venue}
+London School of Economics and Political Science, 2024
+:::
+::: {.entry-note}
+Award of Associate Fellow (AFHEA) after completion of Eden Fellows Professional Recognition scheme.
+:::
+:::
+
+::: {.entry}
+::: {.entry-title}
+Political theory and the history of political ideas
+:::
+::: {.entry-venue}
+Goethe University Frankfurt; University of Hamburg, 2014–2017
+:::
+::: {.entry-note}
+Teaching Assistant, introductory undergraduate courses in philosophy, ethics, and the history of social and political thought.
+:::
+:::
+:::::
+
+::::: {#projects .tab-panel}
+## Projects {#projects-heading}
+
+::: {.entry}
+::: {.entry-title}
+[Political Process Preferences in Europe (PoPPiE)](https://poppieproject.com/)
+:::
+::: {.entry-note}
+Postdoctoral Research Fellow, since 2025
+
+ERC Starting Grant No. 101163904, University of Southampton
+:::
+
+[PoPPiE](https://poppieproject.com) rethinks how we study citizens' preferences for how democracy should work. Rather than asking people to choose between abstract models of democracy, it looks at the complex political systems they actually live in, and studies the ways in which these preferences are contextual and conditional. The mixed-method project combines quantitative and qualitative data; we conduct focus group and in-depth interviews with citizens in different European countries, shaping the design of several survey experiments on public perceptions of political processes and institutions.
+:::
+
+::: {.entry}
+::: {.entry-title}
+[European Regional Democracy Map](https://www.europeanregionaldemocracy.eu)
+:::
+::: {.entry-note}
+Research and project manager, 2021–2023
+:::
+
+As part of the REGIOPARL project (2020–22), Sarah Meyer, Mario Wolf, and I led the design and implementation of the [European Regional Democracy Map](https://www.europeanregionaldemocracy.eu) (ERDM), in a collaboration with Arjan Schakel. The ERDM was conceived as a hub for various kinds of information and data on the structures and political dynamics of regional democracy in Europe. The interactive website allows exploring and downloading a range of data on regional government, regional election results and governing coalitions across the continent, as well as regional involvement in EU affairs. We published a short [paper](https://d1wqtxts1xzle7.cloudfront.net/94426884/Jahrbuch_des_Foderalismus_2022-libre.pdf?1668731944=&response-content-disposition=inline%3B+filename%3DAustria_in_the_Conference_on_the_Future.pdf&Expires=1796498899&Signature=AQpm5VF~cMNbL6DqA5yFZJhjfJhN5~Drc2OjKumLhvLpXrLky4cRWrzyok6K605OhPRNSForZR8D8beWMFeyauwJVhNtj5YdSSoLvPcJyuuw4C~nEBWq7DB6BA~G9D53F0~fdlJvgoli~ND9Io3RRKVXxpZ5z8ABzwxlkVIviUl33Ud6wZ21N9xQ7ZgS40ptNNaHkgVTNWfIrieGL1E4-trLCSVYIsr-VRugMl5rDklvHQM~QDsWyO-fvgsiwVsqjX1CA1xYJrLlZs5HDzsGAyTyxL-sy4YY2MfJG1upr09XiyCUWufj~UNKQLpoyl1MyZP2nCl3kAjNBZ~3Kyhhgg__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA#page=228) introducing the project in the *Yearbook of Federalism*.
+:::
+:::::
+
+::::
+
+::: {.site-footer}
+© [2026]{.current-year} Paul A. Kindermann · [Imprint & disclaimer](impressum.html)
+:::
+
+:::::::
