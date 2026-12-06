@@ -29,7 +29,6 @@ Visiting Fellow\
 - [CV (PDF)](files/CV_Kindermann.pdf)
 - [Google Scholar](https://scholar.google.com/citations?user=UpFuWHMAAAAJ&hl=en)
 - [Bluesky](https://bsky.app/profile/paul-kindermann.net)
-- [GitHub](https://github.com/PAKindermann)
 - [Email](mailto:p.a.kindermann@soton.ac.uk)
 :::
 
